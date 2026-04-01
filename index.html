@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Le Palais de Jaipur — Restaurant Indien & Pakistanais à Nancy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=Rajdhani:wght@400;500;600;700&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<nav id="navbar">
+  <a href="#" class="nav-logo">Le Palais de Jaipur</a>
+  <ul class="nav-links">
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#formules">Formules</a></li>
+    <li><a href="#atmosphere">Ambiance</a></li>
+    <li><a href="#avis">Avis</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="tel:+33383354142" class="nav-cta">📞 Réserver</a>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<nav class="nav-mobile" id="navMobile">
+  <a href="#menu" onclick="closeMenu()">Menu</a>
+  <a href="#formules" onclick="closeMenu()">Formules</a>
+  <a href="#atmosphere" onclick="closeMenu()">Ambiance</a>
+  <a href="#avis" onclick="closeMenu()">Avis</a>
+  <a href="#contact" onclick="closeMenu()">Contact & Horaires</a>
+  <a href="tel:+33383354142" style="color:var(--saffron)">📞 03 83 35 41 42</a>
+</nav>
+
+<section class="hero">
+  <div class="blur-card">
+    <p class="hero-ornament">✦ Restaurant Indien & Pakistanais · Nancy ✦</p>
+  <h1 class="hero-title">Le Palais<br><em>de Jaipur</em></h1>
+  <p class="hero-sub">Un voyage culinaire authentique au cœur des saveurs indiennes et pakistanaises, en plein centre de Nancy.</p>
+  <div class="hero-sep">
+    <div class="hero-sep-line"></div>
+    <span>✦</span>
+    <div class="hero-sep-line" style="transform:scaleX(-1)"></div>
+  </div>
+  <div class="hero-btns">
+    <a href="tel:+33383354142" class="btn-primary">📞 Réserver une table</a>
+    <a href="#menu" class="btn-outline">Découvrir la carte</a>
+  </div>
+  <div class="hero-badges">
+    <span class="hero-badge">🕌 Halal</span>
+    <span class="hero-badge">🌿 Végétarien</span>
+    <span class="hero-badge">🏠 Fait maison</span>
+    <span class="hero-badge">7j/7 ouvert</span>
+    <span class="hero-badge">🛵 Livraison</span>
+  </div>
+  </div>
+</section>
+
+<div class="ornament-bar"><div class="line rev"></div><span class="motif">✦ ◆ ✦</span><div class="line"></div></div>
+
+<section class="section alt" id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <span class="section-label">Notre histoire</span>
+        <h2 class="section-title">Une cuisine <em>authentique</em> qui dépayse</h2>
+        <p>Fraîchement cuisinées, nos spécialités indiennes et pakistanaises vous transportent délicatement sur un autre continent. Les mélanges d'épices soigneusement sélectionnés réveillent les sens et racontent une histoire millénaire.</p>
+        <p>Notre décor tout en bois sculpté, aux objets traditionnels et aux parfums d'encens mêlés aux épices, vous plonge dans l'atmosphère des grands palais du Rajasthan. Bienvenue chez nous.</p>
+        <p>Cuisine <strong>Halal</strong>, plats végétariens disponibles, ingrédients frais cuisinés chaque jour. Un rapport qualité‑prix reconnu par des centaines de convives nancéiens.</p>
+        <div class="about-tags">
+          <span class="tag">Halal</span><span class="tag">Végétarien</span><span class="tag">Fait maison</span>
+          <span class="tag">Épices fraîches</span><span class="tag">Livraison Uber Eats</span>
+          <span class="tag">Terrasse</span><span class="tag">Groupes bienvenus</span><span class="tag">À emporter</span>
+        </div>
+      </div>
+      <div class="about-card reveal">
+        <div class="stat-grid">
+          <div class="stat"><span class="stat-num">4.1</span><span class="stat-label">Note Google</span></div>
+          <div class="stat"><span class="stat-num">323</span><span class="stat-label">Avis Tripadvisor</span></div>
+          <div class="stat"><span class="stat-num">7j/7</span><span class="stat-label">Ouvert</span></div>
+          <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Recommandent</span></div>
+        </div>
+        <div class="card-quote">
+          <p>« Classé parmi les meilleurs restaurants indiens de Nancy »</p>
+          <small>Tripadvisor</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ornament-bar"><div class="line rev"></div><span class="motif">✦ ◆ ✦</span><div class="line"></div></div>
+
+<section class="section" id="menu">
+  <div class="section-inner">
+    <div class="menu-header reveal">
+      <span class="section-label">La carte</span>
+      <h2 class="section-title">Nos <em>spécialités</em></h2>
+      <p style="color:var(--muted);max-width:440px;margin:0 auto;font-size:.95rem">Des saveurs authentiques, cuisinées avec passion et les meilleures épices.</p>
+    </div>
+    <div class="menu-cats reveal">
+      <button class="cat-btn active" onclick="filterMenu('all',this)">Tout</button>
+      <button class="cat-btn" onclick="filterMenu('entrees',this)">Entrées</button>
+      <button class="cat-btn" onclick="filterMenu('plats',this)">Plats</button>
+      <button class="cat-btn" onclick="filterMenu('vegeta',this)">Végétarien</button>
+      <button class="cat-btn" onclick="filterMenu('desserts',this)">Desserts</button>
+    </div>
+    <div class="menu-grid" id="menuGrid">
+      <div class="menu-item" data-cat="entrees"><div class="menu-item-info"><div class="menu-item-name">Samoussas (×3)</div><div class="menu-item-desc">Chaussons frits croustillants fourrés viande épicée ou légumes</div><div class="menu-item-badges"><span class="badge badge-h">Halal</span></div></div><div class="menu-item-price">6,50 €</div></div>
+      <div class="menu-item" data-cat="entrees"><div class="menu-item-info"><div class="menu-item-name">Pakora de légumes</div><div class="menu-item-desc">Beignets de légumes épicés en pâte à la farine de pois chiches</div><div class="menu-item-badges"><span class="badge badge-v">Végé</span></div></div><div class="menu-item-price">6,00 €</div></div>
+      <div class="menu-item" data-cat="entrees"><div class="menu-item-info"><div class="menu-item-name">Poulet Tikka</div><div class="menu-item-desc">Morceaux de poulet marinés au yaourt et épices, grillés au tandoor</div><div class="menu-item-badges"><span class="badge badge-h">Halal</span></div></div><div class="menu-item-price">8,50 €</div></div>
+      <div class="menu-item" data-cat="entrees"><div class="menu-item-info"><div class="menu-item-name">Soupe de Lentilles</div><div class="menu-item-desc">Dal soupe onctueuse aux lentilles rouges et épices douces</div><div class="menu-item-badges"><span class="badge badge-v">Végé</span></div></div><div class="menu-item-price">5,50 €</div></div>
+      <div class="menu-item" data-cat="plats"><div class="menu-item-info"><div class="menu-item-name">Butter Chicken</div><div class="menu-item-desc">Poulet tendre mijoté dans une sauce tomate crémeuse au beurre et épices</div><div class="menu-item-badges"><span class="badge badge-h">Halal</span></div></div><div class="menu-item-price">14,90 €</div></div>
+      <div class="menu-item" data-cat="plats"><div class="menu-item-info"><div class="menu-item-name">Shahi Korma Doux</div><div class="menu-item-desc">Curry crémeux aux noix de cajou, nappé d'une sauce royale parfumée</div><div class="menu-item-badges"><span class="badge badge-h">Halal</span></div></div><div class="menu-item-price">15,50 €</div></div>
+      <div class="menu-item" data-cat="plats"><div class="menu-item-info"><div class="menu-item-name">Madras Épicé</div><div class="menu-item-desc">Curry relevé aux tomates, piments et épices du Sud de l'Inde</div><div class="menu-item-badges"><span class="badge badge-h">Halal</span><span class="badge badge-s">Épicé</span></div></div><div class="menu-item-price">14,50 €</div></div>
+      <div class="menu-item" data-cat="plats"><div class="menu-item-info"><div class="menu-item-name">Biryani de Poulet</div><div class="menu-item-desc">Riz basmati parfumé au safran, cuit avec poulet et épices entières</div><div class="menu-item-badges"><span class="badge badge-h">Halal</span></div></div><div class="menu-item-price">16,00 €</div></div>
+      <div class="menu-item" data-cat="plats"><div class="menu-item-info"><div class="menu-item-name">Biryani de Crevettes</div><div class="menu-item-desc">Riz au safran aux crevettes, coriandre fraîche et épices côtières</div><div class="menu-item-badges"><span class="badge badge-s">Mer</span></div></div><div class="menu-item-price">17,50 €</div></div>
+      <div class="menu-item" data-cat="plats"><div class="menu-item-info"><div class="menu-item-name">Agneau Vindaloo</div><div class="menu-item-desc">Curry d'agneau très épicé, mariné au vinaigre et piments de Goa</div><div class="menu-item-badges"><span class="badge badge-h">Halal</span><span class="badge badge-s">Fort</span></div></div><div class="menu-item-price">16,50 €</div></div>
+      <div class="menu-item" data-cat="vegeta"><div class="menu-item-info"><div class="menu-item-name">Palak Paneer</div><div class="menu-item-desc">Fromage indien dans une sauce crémeuse aux épinards et épices douces</div><div class="menu-item-badges"><span class="badge badge-v">Végé</span></div></div><div class="menu-item-price">13,50 €</div></div>
+      <div class="menu-item" data-cat="vegeta"><div class="menu-item-info"><div class="menu-item-name">Dal Makhani</div><div class="menu-item-desc">Lentilles noires mijotées toute une nuit au beurre et crème fraîche</div><div class="menu-item-badges"><span class="badge badge-v">Végé</span></div></div><div class="menu-item-price">12,50 €</div></div>
+      <div class="menu-item" data-cat="vegeta"><div class="menu-item-info"><div class="menu-item-name">Chana Masala</div><div class="menu-item-desc">Pois chiches épicés dans une sauce tomate aux épices du Pendjab</div><div class="menu-item-badges"><span class="badge badge-v">Végé</span></div></div><div class="menu-item-price">12,00 €</div></div>
+      <div class="menu-item" data-cat="vegeta"><div class="menu-item-info"><div class="menu-item-name">Naan au Fromage</div><div class="menu-item-desc">Pain levé cuit au tandoor, fourré de fromage fondu et beurre clarifié</div><div class="menu-item-badges"><span class="badge badge-v">Végé</span></div></div><div class="menu-item-price">3,50 €</div></div>
+      <div class="menu-item" data-cat="desserts"><div class="menu-item-info"><div class="menu-item-name">Glace Mangue & Vanille</div><div class="menu-item-desc">Sorbet maison à la mangue alphonso et glace vanille de Madagascar</div><div class="menu-item-badges"><span class="badge badge-v">Végé</span></div></div><div class="menu-item-price">4,50 €</div></div>
+      <div class="menu-item" data-cat="desserts"><div class="menu-item-info"><div class="menu-item-name">Gulab Jamun</div><div class="menu-item-desc">Boulettes de lait concentré frites, nappées de sirop à la rose</div><div class="menu-item-badges"><span class="badge badge-v">Végé</span></div></div><div class="menu-item-price">4,00 €</div></div>
+      <div class="menu-item" data-cat="desserts"><div class="menu-item-info"><div class="menu-item-name">Lassi à la Mangue</div><div class="menu-item-desc">Boisson rafraîchissante au yaourt battu et pulpe de mangue fraîche</div><div class="menu-item-badges"><span class="badge badge-v">Végé</span></div></div><div class="menu-item-price">3,50 €</div></div>
+      <div class="menu-item" data-cat="desserts"><div class="menu-item-info"><div class="menu-item-name">Kheer</div><div class="menu-item-desc">Riz au lait indien à la cardamome, pétales de rose et pistaches</div><div class="menu-item-badges"><span class="badge badge-v">Végé</span></div></div><div class="menu-item-price">4,00 €</div></div>
+    </div>
+    <p class="menu-note">Carte indicative — prix susceptibles d'évoluer. Consultez-nous pour la carte complète du jour.</p>
+  </div>
+</section>
+
+<div class="ornament-bar"><div class="line rev"></div><span class="motif">✦ ◆ ✦</span><div class="line"></div></div>
+
+<section class="section alt" id="formules">
+  <div class="section-inner">
+    <div class="formules-header reveal">
+      <span class="section-label">Nos formules</span>
+      <h2 class="section-title">Des <em>menus</em> pour tous</h2>
+      <p style="color:var(--muted);max-width:480px;margin:0 auto;font-size:.95rem">Des formules généreuses pour un vrai voyage gustatif, accessibles à toutes les bourses.</p>
+    </div>
+    <div class="formules-grid">
+      <div class="formule-card reveal">
+        <p class="formule-name">Déjeuner</p>
+        <div class="formule-price"><sup>€</sup>15<sup>,90</sup></div>
+        <ul class="formule-items">
+          <li>Entrée au choix</li><li>Plat principal</li><li>Naan nature</li><li>Riz basmati</li>
+        </ul>
+      </div>
+      <div class="formule-card featured reveal">
+        <div class="formule-badge">Le Plus Populaire</div>
+        <p class="formule-name">Découverte</p>
+        <div class="formule-price"><sup>€</sup>19<sup>,90</sup></div>
+        <ul class="formule-items">
+          <li>Entrée au choix</li><li>Plat principal</li><li>Naan au fromage</li><li>Riz basmati</li><li>Dessert ou Lassi</li>
+        </ul>
+      </div>
+      <div class="formule-card reveal">
+        <p class="formule-name">Royal</p>
+        <div class="formule-price"><sup>€</sup>24<sup>,90</sup></div>
+        <ul class="formule-items">
+          <li>Entrée assortie</li><li>2 Plats principaux</li><li>Naan au choix</li><li>Riz basmati</li><li>Dessert maison</li><li>Boisson incluse</li>
+        </ul>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:2rem;font-size:.8rem;color:var(--muted);font-style:italic">Menu végétarien disponible dans toutes les formules · Halal · À partir de 20 € à la carte</p>
+  </div>
+</section>
+
+<div class="ornament-bar"><div class="line rev"></div><span class="motif">✦ ◆ ✦</span><div class="line"></div></div>
+
+<section class="section" id="atmosphere">
+  <div class="section-inner">
+    <div class="atm-grid">
+      <div class="atm-mosaic reveal">
+        <div class="atm-tile wide"></div>
+        <div class="atm-tile atm-left"></div>
+        <div class="atm-tile atm-right"></div>
+      </div>
+      <div class="atm-text reveal">
+        <span class="section-label">L'ambiance</span>
+        <h2 class="section-title">Dépaysement <em>garanti</em></h2>
+        <blockquote>« Ouvrez les yeux, et ça y est — vous êtes en Inde. »</blockquote>
+        <p>Chaque détail a été pensé pour vous transporter : la décoration en bois sculpté, les objets artisanaux rapportés d'Inde, les nappes brodées et les effluves d'encens mêlés aux arômes de notre cuisine.</p>
+        <p>Une ambiance chaleureuse et conviviale, avec un service rapide, souriant, toujours dans la bonne humeur. Nous vous accueillons comme des membres de la famille.</p>
+        <ul class="feature-list">
+          <li>Terrasse en saison</li><li>Wi-Fi gratuit</li><li>Accès PMR</li><li>Groupes & événements</li>
+          <li>À emporter</li><li>Livraison Uber Eats</li><li>Réservation</li><li>Menu végétarien</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ornament-bar"><div class="line rev"></div><span class="motif">✦ ◆ ✦</span><div class="line"></div></div>
+
+<section class="section alt" id="avis">
+  <div class="section-inner">
+    <div class="avis-header reveal">
+      <span class="section-label">Témoignages</span>
+      <h2 class="section-title">Ce que disent <em>nos convives</em></h2>
+      <span class="stars">★★★★☆</span>
+      <p style="font-size:.82rem;color:var(--muted)">4.1/5 sur Google · 4.0 sur Tripadvisor · 82/100 Sluurpy</p>
+    </div>
+    <div class="avis-grid">
+      <div class="avis-card reveal"><p class="avis-quote">Nourriture exceptionnelle, personnel très accueillant et très attentif. Le rapport qualité-prix est génial — foncez-y les yeux fermés !</p><p class="avis-author">Alexandre S.</p><p class="avis-source">Google · novembre 2024</p></div>
+      <div class="avis-card reveal"><p class="avis-quote">Les plats sont excellents et pas trop gras. J'ai pris le menu végétarien, bien servi, copieux et succulent. Je recommande vivement !</p><p class="avis-author">Claire K.</p><p class="avis-source">Sluurpy</p></div>
+      <div class="avis-card reveal"><p class="avis-quote">Très bien accueillis, le repas était vraiment parfait. Menu végétarien au top. On a vraiment bien mangé, c'était un délice !</p><p class="avis-author">Nadège K.</p><p class="avis-source">Tripadvisor · juillet 2024</p></div>
+      <div class="avis-card reveal"><p class="avis-quote">Un voyage culinaire et parfumé à ne pas manquer. The food and service were absolutely incredible — we felt like family!</p><p class="avis-author">Visiteur international</p><p class="avis-source">Petit Futé</p></div>
+      <div class="avis-card reveal"><p class="avis-quote">Bon accueil, belle déco, plats succulents — pas trop gras. Ça fait plaisir de voir un menu complet végétarien !</p><p class="avis-author">Paradise D.</p><p class="avis-source">Sluurpy</p></div>
+      <div class="avis-card reveal"><p class="avis-quote">Accueil chaleureux et sympathique ! Des plats traditionnels aux épices délicates. Un menu découverte qui donne un large choix.</p><p class="avis-author">Patricia W.</p><p class="avis-source">Sluurpy</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="ornament-bar"><div class="line rev"></div><span class="motif">✦ ◆ ✦</span><div class="line"></div></div>
+
+<section class="section" id="contact">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div class="reveal">
+        <span class="section-label">Nous trouver</span>
+        <h2 class="section-title" style="margin-bottom:2rem">Infos <em>pratiques</em></h2>
+        <div class="info-block">
+          <span class="info-label">📍 Adresse</span>
+          <div class="info-value">23, Rue des Maréchaux<br>54000 Nancy<br><small style="color:var(--muted);font-size:.8rem">Parking INDIGO Vaudémont à 181 m · Gare de Nancy à 685 m</small></div>
+        </div>
+        <div class="info-block">
+          <span class="info-label">📞 Téléphone</span>
+          <div class="info-value"><a href="tel:+33383354142">+33 (0)3 83 35 41 42</a></div>
+        </div>
+        <div class="info-block">
+          <span class="info-label">✉️ Email</span>
+          <div class="info-value"><a href="mailto:hello@lt-creative.fr">hello@lt-creative.fr</a></div>
+        </div>
+        <div class="info-block">
+          <span class="info-label">🕐 Horaires</span>
+          <div class="info-value">
+            <div class="horaires-grid">
+              <span class="jour">Lun – Dim</span>
+              <span class="heure">12h00 – 14h30 · 19h00 – 22h30</span>
+            </div>
+            <p style="margin-top:.5rem;font-size:.8rem;color:var(--muted)">Ouvert 7 jours sur 7</p>
+          </div>
+        </div>
+        <div class="info-block">
+          <span class="info-label">💳 Paiements acceptés</span>
+          <div class="pay-tags">
+            <span class="pay-tag">Carte bancaire</span><span class="pay-tag">Sans contact</span>
+            <span class="pay-tag">Tickets restaurant</span><span class="pay-tag">Chèques Resto</span>
+            <span class="pay-tag">Sodexo</span><span class="pay-tag">Espèces</span>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <a href="https://maps.google.com/?q=23+Rue+des+Maréchaux+Nancy" target="_blank" class="map-link">
+          <span class="map-icon">🗺️</span>
+          <p class="map-address">23, Rue des Maréchaux<br>54000 Nancy</p>
+          <p class="map-sub">Ouvrir dans Google Maps ↗</p>
+        </a>
+        <div class="banner"><span>🛵</span><div><strong>Livraison à domicile disponible</strong><small>Via Uber Eats — Commandez en ligne</small></div></div>
+        <div class="banner" style="border-left-color:#2E7D52"><span>📱</span><div><strong>Réservation conseillée le week-end</strong><small>03 83 35 41 42 — ou passez directement</small></div></div>
+        <div class="contact-quote">
+          <p>« Nous vous recevons tous les jours, le midi et le soir, dans une ambiance dépaysante et conviviale, avec un service rapide et toujours dans la bonne humeur. »</p>
+          <small>L'équipe du Palais de Jaipur</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-logo">Le Palais de Jaipur</span>
+  <span class="footer-tag">✦ Restaurant Indien & Pakistanais · Nancy ✦</span>
+  <div class="footer-links">
+    <a href="#about">À propos</a><a href="#menu">Menu</a><a href="#formules">Formules</a>
+    <a href="#atmosphere">Ambiance</a><a href="#avis">Avis</a><a href="#contact">Contact</a>
+  </div>
+  <p class="footer-copy">23, Rue des Maréchaux · 54000 Nancy · +33 (0)3 83 35 41 42</p>
+  <p class="footer-copy">© 2025 Le Palais de Jaipur — Tous droits réservés</p>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>

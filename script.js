@@ -1,0 +1,7 @@
+function toggleMenu(){document.getElementById('hamburger').classList.toggle('open');document.getElementById('navMobile').classList.toggle('open')}
+function closeMenu(){document.getElementById('hamburger').classList.remove('open');document.getElementById('navMobile').classList.remove('open')}
+document.addEventListener('click',e=>{const n=document.getElementById('navMobile'),h=document.getElementById('hamburger');if(n.classList.contains('open')&&!n.contains(e.target)&&!h.contains(e.target))closeMenu()});
+const observer=new IntersectionObserver((entries)=>{entries.forEach((entry,i)=>{if(entry.isIntersecting){setTimeout(()=>entry.target.classList.add('visible'),i*70);observer.unobserve(entry.target)}})},{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+function filterMenu(cat,btn){document.querySelectorAll('.cat-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.menu-item').forEach(item=>{item.style.display=(cat==='all'||item.dataset.cat===cat)?'flex':'none'})}
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})}})});
